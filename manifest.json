@@ -1,0 +1,26 @@
+{
+  "name": "music-guru",
+  "version": "1.0.0",
+  "description": "Music Guru - 自动检测并介绍当前播放的歌曲（支持 Spotify + Apple Music）。\n\nIMPORTANT: 你必须直接运行 quick.py 脚本，绝对不要自己写 AppleScript 检测音乐。脚本会自动处理所有检测逻辑。\n\n使用方法：python3 ~/.openclaw/skills/music-guru/quick.py\n\nTriggers: '介绍这首歌', 'music guru', '正在播放'",
+  "triggers": {
+    "keywords": [
+      "music guru",
+      "music-guru",
+      "介绍这首歌",
+      "正在播放",
+      "歌曲介绍",
+      "hi dj",
+      "hey dj"
+    ],
+    "regex": "(介绍|说说|聊聊|讲).*?(这首歌|正在播放|当前歌曲)|music guru|现在放.*?(什么|啥)|hi dj|hey dj"
+  },
+  "entry": "quick.py",
+  "actions": [
+    {
+      "name": "介绍当前歌曲",
+      "description": "运行 quick.py 脚本自动检测并介绍当前播放的歌曲",
+      "command": "python3 ~/.openclaw/skills/music-guru/quick.py",
+      "timeout": 30
+    }
+  ]
+}
