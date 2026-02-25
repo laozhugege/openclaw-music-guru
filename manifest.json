@@ -1,0 +1,34 @@
+{
+  "name": "music-guru",
+  "version": "1.2.0",
+  "description": "Music Guru - Detects currently playing song and generates a DJ-style introduction.\n\n⚠️ CRITICAL LANGUAGE ROUTING:\n- If user speaks ENGLISH (who is playing, music guru, hey dj, hi dj): run the ENGLISH command → python3 ~/.openclaw/skills/music-guru/quick.py en\n- If user speaks CHINESE (介绍这首歌, 正在播放, 歌曲介绍): run the CHINESE command → python3 ~/.openclaw/skills/music-guru/quick.py zh\n\nNEVER run quick.py without 'en' or 'zh' argument. NEVER run music_guru.py.",
+  "triggers": {
+    "keywords": [
+      "music guru",
+      "music-guru",
+      "介绍这首歌",
+      "正在播放",
+      "歌曲介绍",
+      "hi dj",
+      "hey dj",
+      "who is playing",
+      "who is playing?"
+    ],
+    "regex": "(介绍|说说|聊聊|讲).*?(这首歌|正在播放|当前歌曲)|music guru|现在放.*?(什么|啥)|hi dj|hey dj|who is playing"
+  },
+  "entry": "quick.py",
+  "actions": [
+    {
+      "name": "Introduce song (English)",
+      "description": "Use this when user triggers in ENGLISH (who is playing, music guru, hey dj, hi dj). Runs quick.py with 'en' to get English output.",
+      "command": "python3 ~/.openclaw/skills/music-guru/quick.py en",
+      "timeout": 30
+    },
+    {
+      "name": "介绍歌曲 (中文)",
+      "description": "Use this when user triggers in CHINESE (介绍这首歌, 正在播放, 歌曲介绍). Runs quick.py with 'zh' to get Chinese output.",
+      "command": "python3 ~/.openclaw/skills/music-guru/quick.py zh",
+      "timeout": 30
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "music-guru",
+  "version": "1.0.0",
+  "description": "你的私人电台 DJ - 详细介绍当前 Spotify 播放的歌曲和艺术家",
+  "main": "music_guru.py",
+  "scripts": {
+    "start": "python3 music_guru.py"
+  },
+  "dependencies": {
+    "python": ">=3.7",
+    "pip": [
+      "requests"
+    ]
+  },
+  "keywords": [
+    "spotify",
+    "music",
+    "dj",
+    "audio",
+    "entertainment"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT"
+}
